@@ -1,0 +1,6 @@
+{
+  "name": "VastuZen Home Designer",
+  "description": "Multilingual, voice-controlled Vastu architectural home planner with a live directional compass, Gemini-powered Vastu reports, and interactive 3D structure visualization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
